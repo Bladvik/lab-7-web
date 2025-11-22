@@ -1,0 +1,154 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    padding: 3px;
+}
+
+.top-section {
+    overflow: hidden;
+    margin-bottom: 3px;
+}
+
+nav {
+    width: 49%;
+    float: left;
+    background-color: #a8c4dc;
+    padding: 20px;
+    border: 2px solid #6b8ba3;
+    height: 180px;
+    margin-right: 2%;
+    overflow-y: auto;
+}
+
+nav h2 {
+    margin-bottom: 15px;
+}
+
+nav ul {
+    list-style: none;
+    text-align: left;
+}
+
+nav ul li {
+    margin: 8px 0;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #1a4d6b;
+    font-weight: bold;
+}
+
+nav ul li a:hover {
+    color: #02b0c7;
+}
+
+header {
+    width: 49%;
+    float: right;
+    background-color: #a8c4dc;
+    padding: 20px;
+    text-align: center;
+    border: 2px solid #6b8ba3;
+    height: 180px;
+}
+
+header p {
+    margin-top: 10px;
+    color: #333;
+}
+
+main {
+    clear: both;
+    background-color: #a8c4dc;
+    padding: 20px;
+    border: 2px solid #6b8ba3;
+    min-height: 150px;
+    margin-bottom: 3px;
+}
+
+main h2 {
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+main article {
+    margin-bottom: 20px;
+    text-align: left;
+}
+
+main article h3 {
+    margin-bottom: 10px;
+    color: #1a4d6b;
+}
+
+main article p {
+    margin-bottom: 10px;
+    line-height: 1.6;
+}
+
+.bottom-section {
+    overflow: hidden;
+}
+
+.additional {
+    width: 49%;
+    float: left;
+    background-color: #a8c4dc;
+    padding: 20px;
+    border: 2px solid #6b8ba3;
+    height: 220px;
+    margin-right: 2%;
+    overflow-y: auto;
+}
+
+.additional h3 {
+    margin-bottom: 15px;
+}
+
+.additional h4 {
+    margin: 10px 0;
+    color: #1a4d6b;
+}
+
+.additional ul {
+    list-style: none;
+    margin-bottom: 15px;
+}
+
+.additional ul li {
+    margin: 5px 0;
+}
+
+.additional ul li a {
+    text-decoration: none;
+    color: #1a4d6b;
+}
+
+.additional ul li a:hover {
+    color: #02b0c7;
+}
+
+footer {
+    width: 49%;
+    float: right;
+    background-color: #a8c4dc;
+    padding: 20px;
+    text-align: center;
+    border: 2px solid #6b8ba3;
+    height: 220px;
+}
+
+footer h3 {
+    margin-bottom: 15px;
+}
+
+footer p {
+    margin: 8px 0;
+    color: #333;
+}
